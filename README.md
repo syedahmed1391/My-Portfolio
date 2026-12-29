@@ -8,9 +8,6 @@
 
 A modern, animated personal portfolio built by **Ahmed Hasan**—a BS Software Engineering student specializing in full-stack development alongside video editing, photo editing, and 3D animation. Powered by a **MERN** backend that validates, rate-limits, stores, and optionally emails contact form submissions.
 
-> **Live Demo:** `[Add your deployed link here]`  
-> **Preview:** `![Portfolio Preview](path/to/screenshot.png)`
-
 ---
 
 ## Key Features
